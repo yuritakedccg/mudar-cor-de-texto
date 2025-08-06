@@ -1,0 +1,11 @@
+.accessibility-container {
+  position: fixed;
+  bottom: 20px; /* 20px da parte inferior */
+  right: 20px; /* 20px da direita */
+  z-index: 1000; /* Garante que ele fique acima de outros elementos */
+}
+
+/* Oculta o menu por padrão */
+.hidden {
+  display: none;
+}
